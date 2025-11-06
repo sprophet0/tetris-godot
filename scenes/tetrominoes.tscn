@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c1luioeshe286"]
+
+[node name="tetrominoes" type="Node"]
+
+[node name="Orange Ricky" type="Sprite2D" parent="."]
+
+[node name="Blue Ricky" type="Sprite2D" parent="."]
+
+[node name="Cleveland Z" type="Sprite2D" parent="."]
+
+[node name="Rhode Island Z" type="Sprite2D" parent="."]
+
+[node name="Hero" type="Sprite2D" parent="."]
+
+[node name="TeeWee" type="Sprite2D" parent="."]
+
+[node name="Box" type="Sprite2D" parent="."]
